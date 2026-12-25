@@ -41,7 +41,6 @@ Step
 |キースイッチ（[遊舎工房](https://shop.yushakobo.jp/collections/cherry-mx-clone)、[TALPKEYBOARD](https://shop.talpkeyboard.com/collections/keyswitch?ref=tarohayashi)）|〜20|CherryMX互換|
 |キーキャップ（[遊舎工房](https://shop.yushakobo.jp/collections/keycaps)、[TALPKEYBOARD](https://shop.talpkeyboard.com/collections/keycaps?ref=tarohayashi)）|〜20|スイッチに合うもの|
 |USB ケーブル|1|データ転送対応のもの|
-|Raspberry Pi Pico（同梱でない場合）|1|互換品には適合しないものがあります。|
 
 ### オプション
 
